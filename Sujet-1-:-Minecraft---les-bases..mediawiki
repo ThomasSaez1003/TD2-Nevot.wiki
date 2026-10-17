@@ -1,0 +1,63 @@
+= Minecraft : les bases =
+
+'''Minecraft''' est un jeu vidéo où tout est fait de blocs. On peut explorer, construire et survivre. Il a été créé par Markus Persson, puis développé par ''Mojang Studios''. Microsoft a racheté le studio en 2014.<ref>Wikipédia, « Minecraft », https://fr.wikipedia.org/wiki/Minecraft</ref>
+
+== Le principe du jeu ==
+Le joueur arrive dans un monde immense, créé au hasard. Il peut :
+* récolter des ressources (bois, pierre, minerais...)
+* fabriquer des objets
+* construire des maisons, des châteaux, des machines
+* combattre des monstres
+* explorer des grottes, des villages et d'autres dimensions
+
+== Les modes de jeu ==
+# '''Survie''' : il faut gérer sa vie et sa faim, et récolter pour fabriquer.
+# '''Créatif''' : on a tous les blocs en quantité illimitée et on peut voler.
+# '''Aventure''' : on joue sur des cartes faites par d'autres joueurs.
+# '''Spectateur''' : on regarde le monde sans pouvoir le modifier.<ref>Minecraft Wiki, « Mode de jeu », https://fr.minecraft.wiki</ref>
+
+== Premiers pas en survie ==
+# Frapper un arbre pour récolter du '''bois'''.
+# Fabriquer une '''table de craft''' avec des planches.
+# Faire des outils : pioche, hache, pelle, épée.
+# Construire un abri avant la nuit, car les monstres apparaissent dans le noir.
+# Trouver de la nourriture pour ne pas avoir faim.
+
+== Les outils et leurs matériaux ==
+{| class="wikitable"
+! Matériau !! Solidité !! Où le trouver
+|-
+| Bois || Faible || Les arbres
+|-
+| Pierre || Moyenne || Sous la terre
+|-
+| Fer || Bonne || Dans les grottes
+|-
+| Diamant || Très bonne || Très profond sous terre
+|-
+| Netherite || La meilleure || Dans le Nether
+|}
+
+== Les trois dimensions ==
+* '''Le monde normal''' (la surface) : forêts, déserts, océans, montagnes.
+* '''Le Nether''' : une dimension de feu et de lave, très dangereuse.
+* '''L'End''' : une dimension où se trouve le dragon de l'Ender, le boss final du jeu.
+
+== Quelques monstres à connaître ==
+{| class="wikitable"
+! Monstre !! Particularité
+|-
+| Zombie || Marche lentement, attaque au corps à corps
+|-
+| Squelette || Tire des flèches
+|-
+| Creeper || S'approche en silence puis explose
+|-
+| Enderman || Grand monstre noir qui se téléporte
+|}
+
+== Voir aussi ==
+[[Accueil]]
+
+== Sources ==
+<references />
