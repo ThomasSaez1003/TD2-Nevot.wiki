@@ -5,7 +5,7 @@ Ce wiki est un espace de présentation écrit en '''Wikitexte''', un langage de 
 Il a été réalisé dans le cadre du '''TD2 : Langages de balisage léger''' du cours d'Introduction à l'architecture des ordinateurs. On y trouve plusieurs pages qui présentent des sujets de façon claire, avec leurs sources.
 
 == Au programme ==
-* [[Sujet 1]] : Minecraft - les bases.
+* [[Sujet 1 : Minecraft - les bases.]]
 
 == Comment lire ce wiki ==
 # Choisis une page dans la liste ci-dessus.
