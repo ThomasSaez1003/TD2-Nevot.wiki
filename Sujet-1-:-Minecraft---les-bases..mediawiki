@@ -1,29 +1,82 @@
 = Minecraft : les bases =
 
-'''Minecraft''' est un jeu vidéo où tout est fait de blocs. On peut explorer, construire et survivre. Il a été créé par Markus Persson, puis développé par ''Mojang Studios''. Microsoft a racheté le studio en 2014.<ref>Wikipédia, « Minecraft », https://fr.wikipedia.org/wiki/Minecraft</ref>
+'''Minecraft''' est un jeu vidéo de construction et d'aventure dans un monde fait de blocs. Il a été créé par le Suédois Markus Persson, surnommé « Notch », puis développé par le studio ''Mojang''. Il est sorti en version complète en 2011, et Microsoft a racheté Mojang en 2014.<ref>Wikipédia, « Minecraft », https://fr.wikipedia.org/wiki/Minecraft</ref> C'est l'un des jeux les plus vendus de l'histoire.
 
-== Le principe du jeu ==
-Le joueur arrive dans un monde immense, créé au hasard. Il peut :
+__TOC__
+
+== Présentation générale ==
+
+=== Un jeu « bac à sable » ===
+Minecraft est ce qu'on appelle un jeu '''bac à sable''' (en anglais ''sandbox''). Cela veut dire qu'il n'y a pas d'histoire obligatoire à suivre : le joueur choisit lui-même ce qu'il veut faire. Certains construisent d'immenses villes, d'autres explorent, d'autres cherchent à finir le jeu le plus vite possible.
+
+=== Un monde fait de blocs ===
+Tout dans le jeu est composé de cubes : le sol, les arbres, l'eau, les montagnes. Le joueur peut casser ces blocs pour les récupérer, puis les replacer ailleurs pour construire.
+
+=== Un monde généré au hasard ===
+Chaque nouvelle partie crée un monde différent, calculé à partir d'un nombre appelé la '''graine''' (''seed''). Si deux joueurs utilisent la même graine, ils obtiennent exactement le même monde.<ref>Minecraft Wiki, « Graine », https://fr.minecraft.wiki</ref>
+
+== Ce que le joueur peut faire ==
 * récolter des ressources (bois, pierre, minerais...)
-* fabriquer des objets
+* fabriquer des objets grâce au ''craft''
 * construire des maisons, des châteaux, des machines
+* cultiver des plantes et élever des animaux
 * combattre des monstres
 * explorer des grottes, des villages et d'autres dimensions
+* jouer avec ses amis en ligne
 
 == Les modes de jeu ==
-# '''Survie''' : il faut gérer sa vie et sa faim, et récolter pour fabriquer.
-# '''Créatif''' : on a tous les blocs en quantité illimitée et on peut voler.
-# '''Aventure''' : on joue sur des cartes faites par d'autres joueurs.
-# '''Spectateur''' : on regarde le monde sans pouvoir le modifier.<ref>Minecraft Wiki, « Mode de jeu », https://fr.minecraft.wiki</ref>
+
+{| class="wikitable"
+! Mode !! Description !! Pour qui ?
+|-
+| '''Survie''' || Il faut gérer sa vie et sa faim, récolter et se défendre. || Ceux qui veulent un vrai défi
+|-
+| '''Créatif''' || Blocs illimités, possibilité de voler, aucun danger. || Ceux qui aiment construire
+|-
+| '''Aventure''' || On joue sur des cartes faites par d'autres joueurs, avec des règles limitées. || Ceux qui aiment les histoires
+|-
+| '''Spectateur''' || On traverse les blocs et on observe sans rien modifier. || Ceux qui veulent regarder
+|}
+<ref>Minecraft Wiki, « Mode de jeu », https://fr.minecraft.wiki</ref>
+
+Il existe aussi le niveau de difficulté (paisible, facile, normal, difficile) qui change la force des monstres et la vitesse à laquelle la faim fait perdre de la vie.
 
 == Premiers pas en survie ==
+
+=== Le premier jour ===
 # Frapper un arbre pour récolter du '''bois'''.
-# Fabriquer une '''table de craft''' avec des planches.
+# Transformer le bois en '''planches''', puis fabriquer une '''table de craft'''.
 # Faire des outils : pioche, hache, pelle, épée.
-# Construire un abri avant la nuit, car les monstres apparaissent dans le noir.
-# Trouver de la nourriture pour ne pas avoir faim.
+# Récolter de la pierre pour avoir de meilleurs outils.
+# Trouver de la nourriture (viande, pommes, pain).
+# Construire un abri avant la nuit.
+
+=== Pourquoi la nuit est dangereuse ===
+Quand le soleil se couche, des monstres apparaissent dans les endroits sombres. Pour s'en protéger, on peut s'enfermer dans un abri, ou éclairer ses alentours avec des '''torches''', car les monstres n'apparaissent pas dans la lumière.
+
+=== Dormir dans un lit ===
+Fabriquer un lit permet de dormir pour passer la nuit, et de définir son point de réapparition en cas de mort.
+
+== Le craft : fabriquer des objets ==
+Le '''craft''' (fabrication) consiste à placer des objets dans une grille pour en créer de nouveaux. On utilise la grille 2x2 de l'inventaire, ou la grille 3x3 de la table de craft pour les objets plus complexes.
+
+{| class="wikitable"
+! Objet !! Ingrédients !! Utilité
+|-
+| Planches || 1 bûche || Construire et fabriquer
+|-
+| Bâtons || 2 planches || Fabriquer des outils
+|-
+| Torche || 1 bâton et 1 charbon || Éclairer
+|-
+| Table de craft || 4 planches || Fabriquer des objets avancés
+|-
+| Four || 8 blocs de pierre || Cuire la nourriture et fondre les minerais
+|}
 
 == Les outils et leurs matériaux ==
+Il existe plusieurs matériaux pour les outils. Plus le matériau est rare, plus l'outil est solide et efficace.
+
 {| class="wikitable"
 ! Matériau !! Solidité !! Où le trouver
 |-
@@ -39,25 +92,44 @@ Le joueur arrive dans un monde immense, créé au hasard. Il peut :
 |}
 
 == Les trois dimensions ==
-* '''Le monde normal''' (la surface) : forêts, déserts, océans, montagnes.
-* '''Le Nether''' : une dimension de feu et de lave, très dangereuse.
-* '''L'End''' : une dimension où se trouve le dragon de l'Ender, le boss final du jeu.
 
-== Quelques monstres à connaître ==
+=== Le monde normal ===
+C'est la surface où le joueur commence : forêts, déserts, océans, montagnes, grottes et villages.
+
+=== Le Nether ===
+Une dimension de feu et de lave, très dangereuse. On y accède grâce à un portail construit en obsidienne. On y trouve des ressources rares comme le quartz et les débris antiques.
+
+=== L'End ===
+Une dimension qui flotte dans le vide. C'est là que vit le '''dragon de l'Ender''', le boss final du jeu.<ref>Wikipédia, « Minecraft », https://fr.wikipedia.org/wiki/Minecraft</ref>
+
+== Les monstres à connaître ==
+
 {| class="wikitable"
-! Monstre !! Particularité
+! Monstre !! Particularité !! Comment s'en protéger
 |-
-| Zombie || Marche lentement, attaque au corps à corps
+| Zombie || Marche lentement, attaque au corps à corps || Se battre avec une épée
 |-
-| Squelette || Tire des flèches
+| Squelette || Tire des flèches de loin || Se cacher derrière des blocs
 |-
-| Creeper || S'approche en silence puis explose
+| Creeper || S'approche en silence puis explose || Le frapper puis reculer
 |-
-| Enderman || Grand monstre noir qui se téléporte
+| Araignée || Peut grimper aux murs || Rester éclairé
+|-
+| Enderman || Grand monstre noir qui se téléporte || Ne pas le regarder dans les yeux
 |}
 
+== Les animaux et la nourriture ==
+Le joueur peut élever des vaches, des moutons, des poules et des cochons. Ils donnent de la viande, du lait, des œufs, de la laine ou du cuir. On peut aussi cultiver du blé, des carottes et des pommes de terre dans des champs.
+
+== Conseils pour débutants ==
+* Ne jamais creuser tout droit vers le bas, on risque de tomber dans de la lave.
+* Toujours avoir des torches sur soi.
+* Garder de la nourriture dans son inventaire.
+* Noter les coordonnées de sa maison.
+* Jouer avec des amis rend le début plus facile.
+
 == Voir aussi ==
-[[Accueil]]
+[[Home]]
 
 == Sources ==
 <references />
