@@ -26,4 +26,4 @@ Il a été réalisé dans le cadre du '''TD2 : Langages de balisage léger''' du
 |}
 
 == Créateur ==
-Wiki réalisé par un étudiant : ''Thomas SAEZ''.
+Wiki réalisé par des étudiants : ''Thomas SAEZ'', ''Eros REININGI'', ''Toan PRADIER''.
